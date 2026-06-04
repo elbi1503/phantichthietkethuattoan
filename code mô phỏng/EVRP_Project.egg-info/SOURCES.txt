@@ -1,0 +1,8 @@
+LICENSE
+README.md
+setup.py
+EVRP_Project.egg-info/PKG-INFO
+EVRP_Project.egg-info/SOURCES.txt
+EVRP_Project.egg-info/dependency_links.txt
+EVRP_Project.egg-info/requires.txt
+EVRP_Project.egg-info/top_level.txt
